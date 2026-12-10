@@ -337,7 +337,9 @@ button {
 }
 
 .hero-visual {
+  width: min(82%, 24rem);
   min-width: 0;
+  justify-self: center;
 }
 
 .profile-photo {
@@ -804,7 +806,7 @@ button {
 
   .hero-visual {
     justify-self: end;
-    width: min(100%, 32rem);
+    width: min(100%, 24rem);
   }
 
   .profile-grid {
