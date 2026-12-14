@@ -216,7 +216,6 @@ button {
 .award-grid,
 .engagement-grid,
 .contact-grid,
-.footer-grid,
 .footer-bottom {
   width: 100%;
   max-width: var(--max-width);
@@ -463,6 +462,10 @@ button {
   color: var(--white);
 }
 
+.card-header-full {
+  flex: 1;
+}
+
 .card-header time {
   display: block;
   margin-bottom: var(--space-md);
@@ -525,6 +528,13 @@ button {
   padding: var(--space-md);
   border: 2px solid var(--black);
   background: var(--white);
+}
+
+.small-card h3 {
+  min-height: 2.3em;
+  display: flex;
+  align-items: flex-end;
+  margin-top: auto;
 }
 
 /* --- Kenntnisse --- */
@@ -628,10 +638,11 @@ button {
 
 .award-number {
   display: block;
-  margin-bottom: var(--space-xl);
+  margin-bottom: 0.75rem;
   color: var(--accent);
-  font-size: 0.75rem;
+  font-size: clamp(2rem, 4vw, 3rem);
   font-weight: 800;
+  line-height: 1;
 }
 
 .award-card p {
@@ -704,30 +715,12 @@ button {
   color: var(--white);
 }
 
-.footer-grid {
-  display: grid;
-  gap: var(--space-lg);
-}
-
-.footer-grid h2 {
-  margin: 0 0 var(--space-sm);
-  color: #b9bdbe;
-  font-size: 0.72rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-}
-
-.footer-grid p {
-  margin: 0.25rem 0;
-  overflow-wrap: anywhere;
-}
-
 .footer-bottom {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   gap: var(--space-md);
-  margin-top: var(--space-xl);
+  margin-top: 0;
   padding-top: var(--space-md);
   border-top: 1px solid #555;
 }
@@ -766,10 +759,6 @@ button {
   .award-grid,
   .contact-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .footer-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
   .footer-bottom {
@@ -939,7 +928,6 @@ button {
     color: var(--black);
   }
 
-  .footer-grid h2,
   .footer-bottom p {
     color: var(--black);
   }
