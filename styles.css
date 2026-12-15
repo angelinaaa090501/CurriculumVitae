@@ -362,6 +362,7 @@ button {
 .profile-grid {
   display: grid;
   gap: var(--space-md);
+  align-items: center;
 }
 
 .profile-grid p {
@@ -645,6 +646,14 @@ button {
   line-height: 1;
 }
 
+.small-card time {
+  color: var(--accent);
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  letter-spacing: 0;
+  line-height: 1;
+}
+
 .award-card p {
   margin: var(--space-sm) 0 0;
   color: var(--mid-gray);
@@ -707,6 +716,12 @@ button {
   font-size: clamp(1.1rem, 2vw, 1.5rem);
   font-weight: 700;
   overflow-wrap: anywhere;
+}
+
+.contact-grid > div:first-child p {
+  white-space: nowrap;
+  font-size: clamp(0.7rem, 1.25vw, 1rem);
+  letter-spacing: -0.03em;
 }
 
 .site-footer {
